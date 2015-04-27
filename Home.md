@@ -29,6 +29,7 @@ So the Teensy going to be our controller for base of our robot.
 
 The SN754410 is a quadruple high-current half-H driver designed to provide bidirectional drive currents up to 1 A at voltages from 4.5 V to 36 V. The device is designed to drive inductive loads such as relays,solenoids, DC and bipolar stepping motors, as well as other high-current/high-voltage loads in positive-supply applications.
 
+This is a pin to pin compatible replacement for the L293D.
 ***
 ### Encoder
 Encoders are based on [Magnetic Encoder Pair Kit ](https://www.pololu.com/product/2598)for Micro Metal Gearmotors, 12 CPR, from Pololu.
